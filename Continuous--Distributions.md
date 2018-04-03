@@ -3,6 +3,10 @@
 Is generally used to study the variations, through several samples, of a percentage that represents some phenomenon.
 For example, the daily time that people spend watching television.
 Domain 0..1.
+
+![](https://commons.wikimedia.org/wiki/File:Beta_distribution_pdf.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Beta_distribution_cdf.png/325px-Beta_distribution_cdf.png)
+
 ```ruby
     # Having the value to find
     options = { alpha: 55, beta: 40, x: 0.53 }
