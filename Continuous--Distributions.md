@@ -33,6 +33,8 @@ Domain 0..1.
 The chi-squared distribution is commonly used to study variation in the percentage of something across samples, such as the fraction of the day people spend watching television.
 Is specified by the degrees of freedom and the non-centrality parameter. The distribution is positively asymmetric, but the asymmetry decreases with increasing degrees of freedom.
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Chi-square_distributionPDF.png/325px-Chi-square_distributionPDF.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Chi-square_distributionCDF.png/325px-Chi-square_distributionCDF.png)
 ```ruby
     # Having the value to find
     options = { v: 49, x: 56 }
@@ -59,6 +61,9 @@ Is specified by the degrees of freedom and the non-centrality parameter. The dis
 ## Fisher Snedecor (Continuous distribution)
 
   You can use this function to determine whether two data sets have different degrees of diversity. For example, you can examine the test scores of men and women entering high school and determine if the variability in the females is different from that found in the males.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/F-distribution_pdf.svg/325px-F-distribution_pdf.svg.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/F_distributionCDF.png/325px-F_distributionCDF.png)
 
 ```ruby
     # Having the value to find
@@ -88,6 +93,8 @@ For example, the gamma distribution can describe the time it takes for an electr
 Most electrical components of a particular type will fail at approximately the same time, but a few will take longer to fail.
 alpha, beta, x > 0
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Gamma_distribution_pdf.png/220px-Gamma_distribution_pdf.png)
+
 ```ruby
     # Having the value to find
     options = { a: 5, b: 33, x: 0.25 }
@@ -115,6 +122,9 @@ alpha, beta, x > 0
 - gumbel_maximum
 - gumbel_minimum
 Generalized Extreme Value distribution Type-I) is used to model the distribution of the maximum (or the minimum) of a number of samples of various distributions. This distribution might be used to represent the distribution of the maximum level of a river in a particular year if there was a list of maximum values for the past ten years. It is useful in predicting the chance that an extreme earthquake, flood or other natural disaster will occur.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Gumbel-Density.svg/325px-Gumbel-Density.svg.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Gumbel-Cumulative.svg/325px-Gumbel-Cumulative.svg.png)
 
 ```ruby
     # Having the value to find
@@ -151,6 +161,9 @@ The standard deviation determines the dispersion of the distribution.
 
 When `mean: 0, standard_deviation: 1` is a standardized normal distribution
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Normal_distribution_pdf.png/325px-Normal_distribution_pdf.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Normal_distribution_cdf.png/325px-Normal_distribution_cdf.png)
+
 ```ruby
     # Having the value to find for a standarized
     options = { mean: 0, standard_deviation: 1, x: 1.64489 }
@@ -182,6 +195,7 @@ When `mean: 0, standard_deviation: 1` is a standardized normal distribution
 Returns the log normal distribution of x, where ln(x) is normally distributed with parameters Mean and Standard_dev.
 
 Use this function to analyze data that has been logarithmical transformed
+
 
 ```ruby
     # Having the value to find for a standarized
